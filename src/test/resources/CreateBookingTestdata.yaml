@@ -1,0 +1,10 @@
+testHeaderMap:
+  createBooking:
+    urls:
+      apiurls: https://restful-booker.herokuapp.com
+      apiendpoint: /booking
+    headers:
+    otherParams:
+      statusCode: 200
+      additionalNeeds: Breakfast
+
