@@ -69,8 +69,9 @@ public class restfulBookerTest extends BaseTest {
 
     @Test
     public void createBookingOptimised(){
-       TestData testData = readDataFromDataLoader("/Users/apple/Downloads/API_MODULAR_FRAMEWORK/src/test/resources/CreateBookingTestdata.yaml","createBooking");
         // Read Test data
+       TestData testData = readDataFromDataLoader("/Users/apple/Downloads/API_MODULAR_FRAMEWORK/src/test/resources/CreateBookingTestdata.yaml","createBooking");
+
         // create payload
 
       String payload =  CreateBookingService.createPayload(testdata);
